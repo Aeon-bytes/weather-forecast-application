@@ -1,11 +1,11 @@
-package com.GetWeather;
+package com.weatherforecast;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class GetWeatherApplication {
+public class WeatherForecastApplication {
     public static void main(String[] args) {
-        SpringApplication.run(GetWeatherApplication.class, args);
+        SpringApplication.run(WeatherForecastApplication.class, args);
     }
 }

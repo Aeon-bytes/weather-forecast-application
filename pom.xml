@@ -8,11 +8,11 @@
         <version>4.0.1</version>
         <relativePath/>
     </parent>
-    <groupId>com.getweather</groupId>
-    <artifactId>get-weather</artifactId>
-    <version>0.0.1-SNAPSHOT</version>
-    <name>get-weather</name>
-    <description>Get weather application project using Spring Boot maven and API</description>
+    <groupId>com.weatherforecast</groupId>
+    <artifactId>weather-forecast</artifactId>
+    <version>0.0.5</version>
+    <name>weather-forecast</name>
+    <description>weather forecast application project using Spring Boot maven and API</description>
     <url/>
     <licenses>
         <license/>

@@ -1,6 +1,6 @@
-package com.GetWeather.dto;
+package com.weatherforecast.dto;
 
-public class GWRequest {
+public class WFRequest {
     private String city;
 
     public String getCity() {

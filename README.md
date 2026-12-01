@@ -1,4 +1,4 @@
-# Get Weather Application
+# Weather Forescast Application
 
 A lightweight full-stack weather application that retrieves real-time weather data for any city in the world. Built with a **Spring Boot** backend and a **Vanilla JavaScript** frontend, it leverages free open-source APIs to fetch geolocation and live weather conditions — no API key required.
 
@@ -6,7 +6,7 @@ A lightweight full-stack weather application that retrieves real-time weather da
 
 ## Introduction
 
-Get Weather Application is a simple yet functional web app that allows users to look up the current weather of any city instantly. The user enters a city name into a text field, and the application fetches real-time weather data including temperature, relative humidity, and wind speed.
+Weather Forecast Application is a simple yet functional web app that allows users to look up the current weather of any city. The user enters a city name into a text field, and the application fetches real-time weather data including temperature, relative humidity, and wind speed.
 
 The backend is powered by **Spring Boot**, which acts as a REST API layer. It first resolves the city name into geographic coordinates using the **Open-Meteo Geocoding API**, and then queries the **Open-Meteo Weather API** for the current weather conditions at those coordinates. The frontend is a clean, static HTML/CSS/JS interface served directly by Spring Boot's embedded web server.
 
@@ -44,7 +44,6 @@ The backend is powered by **Spring Boot**, which acts as a REST API layer. It fi
 - **Global Coverage** — Supports cities worldwide via the Open-Meteo geocoding service.
 - **No API Key Required** — Built entirely on free, open-access APIs.
 - **Lightweight & Fast** — Minimal dependencies; single-page frontend served by the Spring Boot embedded server.
-- **Graceful Error Handling** — Returns user-friendly messages when a city is not found or the API is unreachable.
 
 ---
 
@@ -63,8 +62,8 @@ Before running the application, ensure the following are installed on your machi
 
 **1. Clone the repository**
 ```bash
-git clone https://github.com/Aeon-bytes/Get-Weather-Application.git
-cd Get-Weather-Application
+git clone https://github.com/Aeon-bytes/weather-forecast-application.git
+cd weather-forecast-application
 ```
 
 **2. Start the Spring Boot server**

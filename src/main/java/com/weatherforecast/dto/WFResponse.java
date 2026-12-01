@@ -1,9 +1,9 @@
-package com.GetWeather.dto;
+package com.weatherforecast.dto;
 
-public class GWResponse {
+public class WFResponse {
     private String result;
 
-    public GWResponse(String result) {
+    public WFResponse(String result) {
         this.result = result;
     }
 

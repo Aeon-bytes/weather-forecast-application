@@ -1,7 +1,7 @@
-package com.GetWeather;
+package com.weatherforecast;
 
-import com.GetWeather.dto.GWRequest;
-import com.GetWeather.dto.GWResponse;
+import com.weatherforecast.dto.WFRequest;
+import com.weatherforecast.dto.WFResponse;
 import org.json.simple.JSONArray;
 import org.json.simple.JSONObject;
 import org.json.simple.parser.JSONParser;
@@ -16,10 +16,10 @@ import java.nio.charset.StandardCharsets;
 import java.time.Duration;
 
 @Service
-public class GWService {
+public class WFService {
     private static final HttpClient httpClient = HttpClient.newHttpClient();
 
-    public GWResponse getWeather(GWRequest request) throws Exception {
+    public WFResponse getWeather(WFRequest request) throws Exception {
         String result;
         try {
             String cityName = request.getCity();
@@ -28,13 +28,13 @@ public class GWService {
 
             if (locationData == null || !locationData.containsKey("results")) {
                 result = "The results for the city " + cityName + " is not available.";
-                return new GWResponse(result);
+                return new WFResponse(result);
             }
 
             JSONArray dataResults = (JSONArray) locationData.get("results");
             if (dataResults.isEmpty()) {
                 result = "No location found for: " + cityName;
-                return new GWResponse(result);
+                return new WFResponse(result);
             }
             JSONObject location = (JSONObject) dataResults.get(0);
 
@@ -46,7 +46,7 @@ public class GWService {
 
             if (weatherData == null || !weatherData.containsKey("current")) {
                 result = "Could not retrieve weather data.";
-                return new GWResponse(result);
+                return new WFResponse(result);
             }
 
             JSONObject weather_results = (JSONObject) weatherData.get("current");
@@ -74,11 +74,11 @@ public class GWService {
                             "Wind speed: " + wind_speed + wind_speed_unit
             );
 
-            return new GWResponse(sb.toString());
+            return new WFResponse(sb.toString());
 
         } catch (Exception e) {
             result = e.getMessage();
-            return new GWResponse(result);
+            return new WFResponse(result);
         }
     }
 
